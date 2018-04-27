@@ -7,5 +7,5 @@ We hebben samen overlegd wat we precies zouden doen voor het project en een pres
 Jannes: Eerste code geschreven die adhv een API de data ophaalt en dan de assen tekent en de data een weergeeft (nog niet op een goede manier). Verder ook al code geschreven om in en uit te zoomen op de data.
 
 ### Donderdag 26 april
-Jannes: enkele fouten opgespoord en begonnen met een candlebar chart te maken
+Jannes: enkele fouten opgespoord en begonnen met een candlebar chart te maken    
 Ruben: Begonnen met een donut chart te maken (?)
