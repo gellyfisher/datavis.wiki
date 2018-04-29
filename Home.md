@@ -9,3 +9,6 @@ Jannes: Eerste code geschreven die adhv een API de data ophaalt en dan de assen 
 ### Donderdag 26 april
 Jannes: enkele fouten opgespoord en begonnen met een candlebar chart te maken    
 Ruben: Begonnen met een donut chart te maken (?)
+
+### Zondag 29 april
+Jannes: code een beetje verplaatst en effectief de events geimplementeerd.
