@@ -14,4 +14,4 @@ Ruben: Begonnen met een donut chart te maken (?)
 Jannes: code een beetje verplaatst en effectief de events geimplementeerd.
 
 ### Maandag 30 april
-Jannes: Begin van de line chart gemaakt
+Jannes: Begin van de line chart gemaakt, en wat html/js om van grafiek type te veranderen.
