@@ -12,3 +12,6 @@ Ruben: Begonnen met een donut chart te maken (?)
 
 ### Zondag 29 april
 Jannes: code een beetje verplaatst en effectief de events geimplementeerd.
+
+### Maandag 30 april
+Jannes: Begin van de line chart gemaakt
