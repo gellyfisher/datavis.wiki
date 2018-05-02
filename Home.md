@@ -15,3 +15,6 @@ Jannes: code een beetje verplaatst en effectief de events geimplementeerd.
 
 ### Maandag 30 april
 Jannes: Begin van de line chart gemaakt, en wat html/js om van grafiek type te veranderen.
+
+### Woensdag 2 mei
+Samen aan project gewerkt. Events voor de line chart en verder gewerkt aan de Donut chart.
