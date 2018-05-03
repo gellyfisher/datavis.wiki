@@ -38,17 +38,20 @@ Welke coins zijn in?
  - aantal trades per dag, amount traded / day
    # line graph met trade amounts, donut / pie charts met total value traded (bar chart kan maar heeft minder impact? en wordt snel groter -> niet handig als on the fly dingen toevoegen want balken verspringen -> minder overzichtelijk.
 
+Ook gewoon overzicht van koersen van allebei de coins op een grafiek, hoe regelen?
+ - opletten dat absolute waardes niet te veel in het voorgrond komen maar eerder kijken naar totale stijging / daling in percentages, ...
+
 belangrijkste parameters:
  - waarde
  - aantal gebeurde transacties
  - totale waarde van de transacties
   -> waarde verhandeld per transactie gemiddeld
- - waarde
- - waarde
- - waarde
--> afleiden welke
 
 visualiseren corelatie aantal trades -> richting koers?
+
+zoeken welke coin de langste tijd een positieve trend heeft aangehouden en deze in een grafiek steken? bijvoorbeeld positieve trend tijd en stijgingspercentage sinds begin in percentage en zo max vinden?
+
+
 
 vraag: wat zou goed zijn om nog extra te visualiseren?
 
