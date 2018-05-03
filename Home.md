@@ -36,7 +36,7 @@ Samen aan project gewerkt. Events voor de line chart en verder gewerkt aan de Do
 # vergelijken van coins onderling. 
 Welke coins zijn in?
  - aantal trades per dag, amount traded / day
-   # line graph met trade amounts, donut / pie charts met total value traded (bar chart kan maar heeft minder impact? en wordt snel groter -> niet handig als on the fly dingen toevoegen want balken verspringen -> minder overzichtelijk.
+   -> line graph met trade amounts, donut / pie charts met total value traded (bar chart kan maar heeft minder impact? en wordt snel groter -> niet handig als on the fly dingen toevoegen want balken verspringen -> minder overzichtelijk.
 
 Ook gewoon overzicht van koersen van allebei de coins op een grafiek, hoe regelen?
  - opletten dat absolute waardes niet te veel in het voorgrond komen maar eerder kijken naar totale stijging / daling in percentages, ...
