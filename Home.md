@@ -8,7 +8,7 @@ Jannes: Eerste code geschreven die adhv een API de data ophaalt en dan de assen 
 
 ### Donderdag 26 april
 Jannes: enkele fouten opgespoord en begonnen met een candlebar chart te maken    
-Ruben: Begonnen met een donut chart te maken (?)
+Ruben: Begonnen met een donut chart te maken
 
 ### Zondag 29 april
 Jannes: code een beetje verplaatst en effectief de events geimplementeerd.
@@ -18,3 +18,40 @@ Jannes: Begin van de line chart gemaakt, en wat html/js om van grafiek type te v
 
 ### Woensdag 2 mei
 Samen aan project gewerkt. Events voor de line chart en verder gewerkt aan de Donut chart.
+
+
+# Data en voorstellingen
+
+# Dagelijkse / uurlijkse data data per currency
+  - weergeven in candle graph
+  - weergeven in line graph van average
+  - combinatie van beide
+
+# voorstellen waarde van coin, mogelijkheid uitkiezen van coins
+  - donut chart / pie chart
+   -> onmogelijk om geheel overziht te geven van alle mogelijke coins
+   -> top 10 uitkiezen? vergelijkend overzicth per aangeduide coin in pie graph?
+   -> donut chart met label verhelpt het probleem van overlappende animaties bij bijvoorbeeld uitbreiden van een path en het toevoegen vna een nieuwe coin
+
+# vergelijken van coins onderling. 
+Welke coins zijn in?
+ - aantal trades per dag, amount traded / day
+   # line graph met trade amounts, donut / pie charts met total value traded (bar chart kan maar heeft minder impact? en wordt snel groter -> niet handig als on the fly dingen toevoegen want balken verspringen -> minder overzichtelijk.
+
+belangrijkste parameters:
+ - waarde
+ - aantal gebeurde transacties
+ - totale waarde van de transacties
+  -> waarde verhandeld per transactie gemiddeld
+ - waarde
+ - waarde
+ - waarde
+-> afleiden welke
+
+visualiseren corelatie aantal trades -> richting koers?
+
+vraag: wat zou goed zijn om nog extra te visualiseren?
+
+
+
+
