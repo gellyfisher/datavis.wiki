@@ -55,6 +55,16 @@ zoeken welke coin de langste tijd een positieve trend heeft aangehouden en deze 
 
 vraag: wat zou goed zijn om nog extra te visualiseren?
 
+###commentaar
+1w 1m ... selectie
+duidelijker coins selecteren langs rechts
+bar chart eronder
+met een lijn aanduiden en dan waardes aangeven op die positie
+
+beginnen op 100% en zo een trend bekijken
+
+label op y as
+
 
 
 
