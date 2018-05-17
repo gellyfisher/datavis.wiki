@@ -67,4 +67,12 @@ label op y as
 
 
 
+#################
+# Visualisaties #
+#################
+
+
+# Candle Graph
+
+
 
