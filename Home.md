@@ -67,12 +67,14 @@ label op y as
 
 
 
-#################
-# Visualisaties #
-#################
+
+# Visualisaties 
+To compare our cryptocurrency, we were aiming to find a way to compare cryptocurrencies with each other.
+
+## Candle Graph
 
 
-# Candle Graph
+## Donut chart
 
 
 
